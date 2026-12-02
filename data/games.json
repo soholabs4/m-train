@@ -1,0 +1,7 @@
+[
+  { "id": "25-0", "title": "25-0", "path": "25-0/", "status": "live", "tagline": "Mental-math season: 25 quick games, then win back your losses." },
+  { "id": "test-companion", "title": "Test Companion", "path": "test-companion/", "status": "soon", "tagline": "Log A–E answers while you do a practice test; graded instantly." },
+  { "id": "re-tries", "title": "Re-tries", "path": "re-tries/", "status": "soon", "tagline": "Missed problems come back days later." },
+  { "id": "read-check", "title": "Read-Check", "path": "read-check/", "status": "soon", "tagline": "What is the question really asking?" },
+  { "id": "estimate", "title": "Estimate & Eliminate", "path": "estimate/", "status": "soon", "tagline": "Knock out wrong choices before you calculate." }
+]
